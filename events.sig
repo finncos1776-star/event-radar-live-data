@@ -1,1 +1,1 @@
-{"schema":"event-radar-live-feed-signature-v1","algorithm":"Ed25519","keyId":"b25c5fb3d2fdd617","generatedAt":"2026-11-30T23:08:47.127Z","signature":"4PFmtLO5hckzDBVcLU+sHQhAHB7IE96SuOr4ojKSnOmYkXb0qlywAExmzPHchv/KCN/Um/lhaJkvQNUFI95NDA=="}
+{"schema":"event-radar-live-feed-signature-v1","algorithm":"Ed25519","keyId":"b25c5fb3d2fdd617","generatedAt":"2026-12-01T11:38:17.107Z","signature":"Ldz376Q7ZGC2/CNrFOnvUsN6TMtH1sl5ZeVREXjFFFC614tUF8IzzOsOhn22rWfu5DhZY0wLNpcXmUgb390wDw=="}
