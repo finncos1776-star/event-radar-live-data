@@ -1,7 +1,7 @@
 {
   "schema": "event-radar-live-feed-health-v1",
-  "generatedAt": "2026-12-04T11:09:36.970Z",
-  "total": 1832,
+  "generatedAt": "2026-12-04T23:08:26.707Z",
+  "total": 1803,
   "source": "local-event-radar",
   "signatureKeyId": "b25c5fb3d2fdd617"
 }
